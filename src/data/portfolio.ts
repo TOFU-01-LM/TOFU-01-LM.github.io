@@ -17,8 +17,8 @@ import type {
 
 export const PROFILE: ProfileConfig = {
   // 1. Identity & Header
-  name: 'Alex Rivera',
-  initials: 'AR',
+  name: 'TOFU',
+  initials: 'TF',
   role: 'Software Engineer & Product Builder',
   headline: 'Designing fast interfaces and reliable systems for the modern web.',
   statusBadge: 'Open to New Opportunities',
