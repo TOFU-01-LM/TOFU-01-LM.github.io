@@ -3,6 +3,7 @@ import { FileText, Menu, Moon, Sun, X } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 import type { Theme } from '../types/portfolio';
 import { getPublicAssetHref } from '../utils/links';
+import { LogoMark } from './LogoMark';
 
 export interface NavSectionItem {
   id: string;
@@ -33,9 +34,7 @@ export function MobileHeader({
           href="#top"
           className="flex items-center gap-2.5 font-display text-sm font-bold tracking-tight text-zinc-900 dark:text-zinc-50"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--accent)] font-mono text-xs font-semibold text-[var(--accent-fg)]">
-            {PROFILE.initials}
-          </span>
+          <LogoMark className="h-8 w-8 shrink-0 rounded-xl" />
           <span>{PROFILE.name}</span>
         </a>
 

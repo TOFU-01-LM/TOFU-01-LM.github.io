@@ -22,7 +22,7 @@ export const PROFILE: ProfileConfig = {
   role: 'Software Engineer & Product Builder',
   headline: 'Designing fast interfaces and reliable systems for the modern web.',
   statusBadge: 'Open to New Opportunities',
-  location: 'Your City, Country',
+  location: 'Yangon, Myanmar',
   // Optional: set an IANA timezone like 'Asia/Yangon' or 'America/New_York' for tenure calculation.
   timezone: '',
 

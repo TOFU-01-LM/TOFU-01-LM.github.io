@@ -4,6 +4,7 @@ import { PROFILE } from '../data/portfolio';
 import type { Theme } from '../types/portfolio';
 import { getPublicAssetHref, isConfiguredUrl } from '../utils/links';
 import { GitHubIcon, LinkedInIcon, XIcon } from './BrandIcons';
+import { LogoMark } from './LogoMark';
 import type { NavSectionItem } from './MobileHeader';
 
 interface ProfileSidebarProps {
@@ -68,9 +69,7 @@ export function ProfileSidebar({
                 className="h-16 w-16 rounded-2xl border border-zinc-200 object-cover shadow-sm dark:border-zinc-700"
               />
             ) : (
-              <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[var(--accent)] font-display text-xl font-bold tracking-tight text-[var(--accent-fg)] shadow-sm">
-                {PROFILE.initials}
-              </div>
+              <LogoMark className="h-16 w-16 shrink-0 rounded-2xl shadow-sm" title={`${PROFILE.name} logo`} />
             )}
 
             <button
